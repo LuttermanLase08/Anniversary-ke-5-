@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dua Bintang — 5 Tahun Bersinar Untukmu</title>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400;1,6..96,500&family=Jost:wght@100;200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- ════════ LOADING ════════ -->
+<div id="loading">
+  <div class="l-solar">
+    <div class="l-orbit"></div>
+    <div class="l-orbit"></div>
+    <div class="l-orbit"></div>
+    <div class="l-star-a"></div>
+    <div class="l-orbit-planet"><div class="l-star-b"></div></div>
+  </div>
+  <div class="l-title-big">Dua Bintang · Lima Tahun Bersinar</div>
+  <div class="l-label">Memuat kisah di antara dua galaksi…</div>
+  <div class="l-bar"><div class="l-progress"></div></div>
+</div>
+
+<!-- ════════ INTRO ════════ -->
+<div id="intro">
+  <div class="intro-nebula"></div>
+  <canvas id="introCanvas"></canvas>
+  <div class="intro-center">
+    <div class="intro-two-stars">
+      <div class="i-star amber">
+        <div class="i-star-glow"></div>
+        <div class="i-star-name">Kamu</div>
+      </div>
+      <div class="i-connection">
+        <div class="i-conn-line"></div>
+        <div class="i-conn-heart">♥</div>
+        <div class="i-conn-line"></div>
+      </div>
+      <div class="i-star blue">
+        <div class="i-star-glow"></div>
+        <div class="i-star-name">Aku</div>
+      </div>
+    </div>
+    <div class="intro-dates">23 · 02 · 2021 — 23 · 02 · 2026</div>
+    <div class="intro-title">Dua Bintang yang<br>Belum Pernah <em>Bertemu</em></div>
+    <div class="intro-tagline">Tapi selalu bisa saling menerangi,<br>menembus jarak sejauh apapun.</div>
+    <button class="intro-btn" id="enterBtn">✦ &nbsp; Lihat Bintang Kita &nbsp; ✦</button>
+  </div>
+</div>
+
+<!-- ════════ MAIN ════════ -->
+<div id="main">
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- HERO -->
+  <section class="hero z1">
+    <div class="hero-aurora"></div>
+    <svg class="hero-constellation" width="100%" height="100%" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice">
+      <!-- Constellation lines — decorative -->
+      <line x1="100" y1="200" x2="280" y2="150" stroke="rgba(200,216,236,0.04)" stroke-width="1"/>
+      <line x1="280" y1="150" x2="420" y2="250" stroke="rgba(200,216,236,0.04)" stroke-width="1"/>
+      <line x1="1100" y1="600" x2="1250" y2="550" stroke="rgba(200,216,236,0.03)" stroke-width="1"/>
+      <line x1="1250" y1="550" x2="1320" y2="640" stroke="rgba(200,216,236,0.03)" stroke-width="1"/>
+      <circle cx="100" cy="200" r="2" fill="rgba(255,214,160,0.4)"/>
+      <circle cx="280" cy="150" r="1.5" fill="rgba(200,216,236,0.3)"/>
+      <circle cx="420" cy="250" r="2.5" fill="rgba(168,212,255,0.4)"/>
+      <circle cx="1100" cy="600" r="2" fill="rgba(255,214,160,0.3)"/>
+      <circle cx="1250" cy="550" r="1.5" fill="rgba(200,216,236,0.25)"/>
+      <circle cx="1320" cy="640" r="2" fill="rgba(168,212,255,0.35)"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="h-eyebrow">Happy 5th Anniversary · 23.02.2021 — 23.02.2026</div>
+      <h1 class="h-main-title">
+        <span class="amber">Bintang</span>mu<br>
+        &amp; <span class="blue">Bintang</span>ku —<br>
+        Lima Tahun Bersinar
+      </h1>
+      <div class="h-subtitle">Tanpa Pernah Berada di Langit yang Sama · Tapi Selalu Saling Melihat</div>
+      <div class="h-star-line">
+        <span class="hsl-star a">★</span>
+        <div class="hsl-dots">
+          <div class="hsl-dot"></div><div class="hsl-dot"></div>
+          <div class="hsl-dot"></div><div class="hsl-dot"></div>
+          <div class="hsl-dot"></div>
+        </div>
+        <span class="hsl-star b">★</span>
+      </div>
+      <p class="h-verse">
+        Di antara semua bintang di langit,<br>
+        <span class="glow-a">kamu adalah yang paling terang bagiku</span> —<br>
+        meski aku belum pernah melihatmu<br>
+        <span class="glow-b">selain lewat cahaya layar kecil ini.</span>
+      </p>
+      <div class="h-timer">
+        <div class="t-seg"><div class="t-num" id="ty">5</div><div class="t-lbl">Tahun</div></div>
+        <div class="t-colon">·</div>
+        <div class="t-seg"><div class="t-num" id="tmo">00</div><div class="t-lbl">Bulan</div></div>
+        <div class="t-colon">·</div>
+        <div class="t-seg"><div class="t-num" id="td">00</div><div class="t-lbl">Hari</div></div>
+        <div class="t-colon">·</div>
+        <div class="t-seg"><div class="t-num" id="th">00</div><div class="t-lbl">Jam</div></div>
+        <div class="t-colon">·</div>
+        <div class="t-seg"><div class="t-num" id="tm">00</div><div class="t-lbl">Menit</div></div>
+        <div class="t-colon">·</div>
+        <div class="t-seg"><div class="t-num" id="ts">00</div><div class="t-lbl">Detik</div></div>
+      </div>
+    </div>
+    <div class="h-scroll-hint">
+      <div class="scroll-txt">Jelajahi</div>
+      <div class="scroll-glow"></div>
+    </div>
+  </section>
+
+  <!-- TWO STARS -->
+  <section class="two-stars z1">
+    <div class="ts-inner">
+      <div class="ts-header">
+        <div class="ts-label rv">Dua Bintang</div>
+        <h2 class="ts-title rv d1">
+          <em class="a">Kamu</em> di sana.<br>
+          <em class="b">Aku</em> di sini.<br>
+          Tapi kita selalu<br>di bawah langit yang sama.
+        </h2>
+      </div>
+      <div class="ts-grid">
+        <div class="star-card amber-card rv">
+          <div class="sc-glow"></div>
+          <div class="sc-star-icon">★</div>
+          <div class="sc-label">Bintang Ambar</div>
+          <div class="sc-name">Kamu</div>
+          <p class="sc-text">Kamu jauh dari aku. Aku tidak bisa menyentuhmu, tidak bisa duduk di sebelahmu — hanya bisa mendengar kabarmu - bisa mendengarkan ceritamu. Selalu cukup untuk membuatku merasa tidak sendirian di sini.</p>
+        </div>
+        <div class="ts-middle rv d2">
+          <div class="conn-line-v"></div>
+          <div class="conn-dot a"></div>
+          <div class="conn-dot m"></div>
+          <div class="conn-heart-v">♥</div>
+          <div class="conn-dot m"></div>
+          <div class="conn-dot b"></div>
+          <div class="conn-line-v"></div>
+        </div>
+        <div class="star-card blue-card rv d1">
+          <div class="sc-glow"></div>
+          <div class="sc-star-icon">★</div>
+          <div class="sc-label">Bintang Biru</div>
+          <div class="sc-name">Aku</div>
+          <p class="sc-text">Di sini, di tempat yang berbeda darimu, aku terus berdoa — tidak hanya untuk diriku sendiri, tapi untuk kamu. Aku selalu berdoa agar kamu baik-baik saja. Dan kita bisa saling menjaga - saling memahami.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEELINGS -->
+  <section class="feelings z1">
+    <div class="feelings-header">
+      <div class="f-label rv">Konstelasi Perasaan</div>
+      <h2 class="f-title rv d1">Lima Tahun Kita Telah Bersama<br>Aku dan Kamu Saling Menguatkan</h2>
+    </div>
+    <div class="f-grid">
+      <div class="f-cell rv">
+        <div class="f-num">01</div>
+        <span class="f-icon">📡</span>
+        <div class="f-title-small">Membangun Hubungan</div>
+        <p class="f-body">Kita dulu tidak saling mengenal. Berawal dari sebuah candaan. Pada akhirnya kita bisa bertahan sejauh ini. 2 Tahun tanpa ada kabar yang pasti, aku jarang sekali memberimu kabar. Tapi 3 tahun setelah itu, komunikasi kita semakin membaik. Kita semakin sering berkomunikasi. Dan sampai sekarang kita masih terus bersama.</p>
+      </div>
+      <div class="f-cell rv d1">
+        <div class="f-num">02</div>
+        <span class="f-icon">🌌</span>
+        <div class="f-title-small">Jarak yang Terpisah</div>
+        <p class="f-body">LDR bukan hanya sekedar hubungan saja. Tapi banyak tantangan, ujian, masalah yang kita hadapi. Kita harus saling menguatkan. Dan kita harus bersabar. Kita tidak boleh menyerah. Dan kita jangan pernah mencari yang lain lagi.</p>
+      </div>
+      <div class="f-cell rv d2">
+        <div class="f-num">03</div>
+        <span class="f-icon">🔭</span>
+        <div class="f-title-small">Merindukanmu Dari Jauh</div>
+        <p class="f-body">Di setiap saat, aku selalu rindu denganmu . Kadang air mata ini tidak tahan untuk terjatuh. Karena aku memang benar-benar takut kehilangan sosok sepertimu. Dan aku hanya selalu meminta kepda Tuhan agar aku dan kamu bisa bersama.</p>
+      </div> 
+      <div class="f-cell rv d2">
+        <div class="f-num">05</div>
+        <span class="f-icon">☄️</span>
+        <div class="f-title-small">Menunggu Pertemuan</div>
+        <p class="f-body">5 tahun telah berlalu dan kita tidak pernah bertemu. Hanya bisa melihatmu di layar yang bersuara. Tapi,, kita diharuskan lagi untuk bersabar. Aku yakin kita pasti bertemu, asalkan kita bisa saling menjaga</p>
+    </div>
+  </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="letter z1">
+    <div class="letter-inner">
+      <div class="letter-from rv">
+        <div class="lf-line"></div>
+        <div class="lf-text">★ Dari Bintangku · Untukmu ★</div>
+        <div class="lf-line"></div>
+      </div>
+      <div class="letter-body rv d1">
+        <p><span class="amber">Sayangku yang bersinar jauh di sana,</span></p>
+        <p>Lima tahun yang lalu, dua bintang di galaksi yang berbeda mulai saling memancarkan cahaya. Tidak ada yang menyangka cahaya itu akan bertahan selama ini — bahkan tanpa satu pun pertemuan yang nyata.</p>
+        <p>Tapi inilah kita. <strong>Masih bersinar. Masih untuk satu sama lain.</strong></p>
+        <p>Aku sering memikirkan betapa anehnya cinta kita jika dijelaskan kepada orang lain. "Kita tidak pernah bertemu?" Mereka tidak akan mengerti bagaimana seseorang bisa mencintai sepenuhnya tanpa pernah merasakan kehadiran fisik orang yang dicintai.</p>
+        <p>Tapi aku mengerti. <span class="amber">Karena aku merasakannya setiap hari.</span></p>
+        <p>Aku mengenal suaramu lebih dari aku mengenal suara siapapun di sekitarku. Aku tahu kapan kamu sedang berpura-pura baik-baik saja dari cara kamu mengetik. Aku tahu mimpimu, ketakutanmu, hal-hal kecil yang membuatmu bahagia yang tidak kamu ceritakan ke siapapun selain aku.</p>
+        <p><strong>Itu bukan sesuatu yang bisa dibuat-buat. Itu nyata.</strong> Lebih nyata dari banyak hal yang bisa disentuh.</p>
+        <p>Ada satu hal yang paling ingin kukatakan hari ini: aku tidak menyesal. Tidak satu detik pun. Setiap malam yang panjang, setiap rindu yang menumpuk, setiap kali aku ingin menangis karena ingin ada di sisimu — <span class="blue">semua itu adalah harga yang sangat pantas untuk mencintaimu.</span></p>
+        <p>Dan suatu hari — aku percaya ini dengan seluruh jiwaku — dua bintang ini akan akhirnya berada di langit yang sama. Kita akan melihat satu sama lain untuk pertama kalinya. Dan aku yakin, tidak akan ada kata yang cukup untuk menggambarkan momen itu.</p>
+        <p><span class="amber">Sampai hari itu tiba — aku di sini, terus bersinar untukmu.</span></p>
+      </div>
+      <div class="letter-sign rv d2">
+        <div>
+          <div class="ls-from">Bintangmu yang selalu ada</div>
+          <div class="ls-name">LUTTERMAN LASE ★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section class="finale z1">
+    <div class="finale-inner">
+      <div class="finale-asterisk rv">✦</div>
+      <h2 class="finale-title rv d1">
+        Saat Dua Bintang Ini<br>Akhirnya Bertemu —<br>
+        <span class="amber">Itu Akan Menjadi</span><br>
+        Momen Paling Terindah
+      </h2>
+      <p class="finale-body rv d2">
+        Selama lima tahun, kita sudah membuktikan bahwa dua bintang tidak perlu berada di langit yang sama untuk saling menerangi. Aku sangat bersyukur sampai saat ini masih bersamamu. Aku tau, ini tidak mudah. Tapi kita harus melewatinya bersama-sama. Sampai akhirnya Takdir mempertemukan kita.
+      </p>
+      <div class="finale-glow-box rv d3">
+        <p class="finale-quote">
+          "Hari itu belum datang — tapi keyakinan bahwa ia akan datang adalah bahan bakar yang membuat bintang ini terus bersinar,
+          malam demi malam, <span class="amber">tanpa padam, tanpa lelah, tanpa menyerah.</span>"
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-two-stars rv">
+      <div class="ft-star a"></div>
+      <div class="ft-gap"><span></span><span></span><span></span><span></span></div>
+      <span style="color:rgba(255,150,150,.4);font-size:.9rem;">♥</span>
+      <div class="ft-gap"><span></span><span></span><span></span><span></span></div>
+      <div class="ft-star b"></div>
+    </div>
+    <div class="footer-dates rv d1">23 · 02 · 2021 — 23 · 02 · 2026</div>
+    <div class="footer-msg rv d2">
+      Dua Hati · Satu Tujuan  · Cinta tanpa batas <br> 23 Februari 2021 --- 23 Februari 2026
+    </div>
+  </footer>
+
+</div><!-- /#main -->
+
+<script src="script.js"></script>
+</body>
+</html>
